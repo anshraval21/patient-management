@@ -14,6 +14,7 @@ public class PatientMapper {
         patientResponseDTO.setAddress(patient.getAddress());
         patientResponseDTO.setEmail(patient.getEmail());
         patientResponseDTO.setDateOfBirth(patient.getDateOfBirth().toString());
+        patientResponseDTO.setRegisteredDate(patient.getRegisteredDate().toString());
 
         return patientResponseDTO;
     }
